@@ -10,13 +10,20 @@ import SwiftUI
 struct QuestionView : View {
     var body: some View {
         NavigationStack{
-            VStack {
-                
-                Image(systemName: "globe")
-                    .imageScale(.large)
-                    .foregroundStyle(.tint)
-                Text("Hello, world!")
-            }
+                HStack{
+                    Text("What surprised you today?")
+                    Spacer()
+                    Button {
+                    }label: {
+                        Text("\(Image(systemName: "chevron.forward"))answer")
+                    }
+                }
+                .padding()
+                .border(.black)
+            
+                Spacer()
+            
+            
             .padding()
             .navigationTitle("Questions")
             .toolbar {
