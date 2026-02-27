@@ -6,14 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3924476F2F51FF480070B29A /* DiaryAppPracticeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3924476C2F51FF480070B29A /* DiaryAppPracticeApp.swift */; };
+		392447702F51FF480070B29A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3924476A2F51FF480070B29A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3924475C2F51FF000070B29A /* DiaryAppPractice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiaryAppPractice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3924476A2F51FF480070B29A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3924476C2F51FF480070B29A /* DiaryAppPracticeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryAppPracticeApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		3924475E2F51FF000070B29A /* DiaryAppPractice */ = {
+		392447712F51FF590070B29A /* Views */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DiaryAppPractice;
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +39,7 @@
 		392447532F51FF000070B29A = {
 			isa = PBXGroup;
 			children = (
-				3924475E2F51FF000070B29A /* DiaryAppPractice */,
+				3924476D2F51FF480070B29A /* DiaryAppPractice */,
 				3924475D2F51FF000070B29A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +50,16 @@
 				3924475C2F51FF000070B29A /* DiaryAppPractice.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3924476D2F51FF480070B29A /* DiaryAppPractice */ = {
+			isa = PBXGroup;
+			children = (
+				3924476A2F51FF480070B29A /* Assets.xcassets */,
+				3924476C2F51FF480070B29A /* DiaryAppPracticeApp.swift */,
+				392447712F51FF590070B29A /* Views */,
+			);
+			path = DiaryAppPractice;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -61,7 +78,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				3924475E2F51FF000070B29A /* DiaryAppPractice */,
+				392447712F51FF590070B29A /* Views */,
 			);
 			name = DiaryAppPractice;
 			packageProductDependencies = (
@@ -109,6 +126,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				392447702F51FF480070B29A /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +137,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3924476F2F51FF480070B29A /* DiaryAppPracticeApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
