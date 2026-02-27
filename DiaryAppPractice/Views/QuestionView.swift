@@ -10,16 +10,19 @@ import SwiftUI
 struct QuestionView : View {
     var body: some View {
         NavigationStack{
-                HStack{
-                    Text("What surprised you today?")
-                    Spacer()
-                    Button {
-                    }label: {
-                        Text("\(Image(systemName: "chevron.forward"))answer")
-                    }
-                }
-                .padding()
-                .border(.black)
+            answeringView(
+                madeUpQuestion: "If you had to relive one hour of today, which one would it be and why?"
+            )
+            answeringView(
+                madeUpQuestion: "What surprised you today?"
+            )
+            answeringView(
+                madeUpQuestion: "What song is stuck in your head?"
+            )
+            answeringView(
+                madeUpQuestion: "If today was a movie, what song would play during the closing credits?"
+            )
+
             
                 Spacer()
             
